@@ -1,0 +1,23 @@
+﻿id,album_name,artist_name,genre,record_label,release_year,studio_id
+1,Faith,George Michael,Pop,Columbia Records,1987,1
+2,Listen Without Prejudice Vol. 1,George Michael,Pop,Columbia Records,1990,1
+3,Blonde,Frank Ocean,R&B,Boys Don't Cry,2016,2
+4,Channel Orange,Frank Ocean,R&B,Def Jam Recordings,2012,2
+5,Stick Season,Noah Kahan,Indie Folk,Mercury Records,2022,3
+6,The Great Divide,Noah Kahan,Indie Folk,Mercury Records,2026,4
+7,NEVER ENOUGH,Daniel Caesar,R&B,Republic Records,2023,
+8,Son of Spergy,Daniel Caesar,R&B,Republic Records,2025,
+9,"good kid, m.A.A.d city",Kendrick Lamar,Hip-Hop,Top Dawg Entertainment,2012,5
+10,To Pimp a Butterfly,Kendrick Lamar,Hip-Hop,Top Dawg Entertainment,2015,6
+11,AM,Arctic Monkeys,Indie Rock,Domino Recording Company,2013,7
+12,Favourite Worst Nightmare,Arctic Monkeys,Indie Rock,Domino Recording Company,2007,8
+13,In Rainbows,Radiohead,Alternative Rock,XL Recordings,2007,9
+14,OK Computer,Radiohead,Alternative Rock,Parlophone,1997,10
+15,Currents,Tame Impala,Psychedelic Pop,Interscope Records,2015,11
+16,The Slow Rush,Tame Impala,Psychedelic Pop,Interscope Records,2020,12
+17,Wish You Were Here,Pink Floyd,Progressive Rock,Harvest Records,1975,13
+18,The Dark Side of the Moon,Pink Floyd,Progressive Rock,Harvest Records,1973,13
+19,What's Going On,Marvin Gaye,Soul,Tamla,1971,14
+20,Let's Get It On,Marvin Gaye,Soul,Tamla,1973,15
+21,California Sunrise,Jon Pardi,Country,Capitol Records Nashville,2016,16
+22,Heartache Medication,Jon Pardi,Country,Capitol Records Nashville,2019,16
